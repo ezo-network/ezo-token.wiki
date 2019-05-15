@@ -1,3 +1,7 @@
+Element Zero is a not-for-profit next generation payment network based on an algorithmic stablecoin creation platform. Element Zero is designed with the hope of making the world better for all, by providing a new form of payment that is protected against long-term inflation and eliminates the possibility for any volatility in the first place.
+
+Element Zero, created by Jointer, Inc. a blockchain startup based in Silicon Valley, CA emerged from Jointer’s need to provide its users a solution for stable, decentralized cryptocurrency payments. After in-depth reviews of existing stablecoins, Jointer concluded that none of the current stablecoins in the market were truly decentralized or 100% stable. Another factor identified during due diligence was that none of the stablecoins combat inflation, something needed in order to protect long-term purchasing power.
+
 - [Who We Are]()
   - [Advisors]()
   - [Team]()
