@@ -10,4 +10,4 @@ To further protect the system from abuse, the smart contract will implement a pa
 
 **Two-way Transaction**
 
-![todo](todo)
+![Two-way Transaction](https://i.imgur.com/7IvUUki.png)
