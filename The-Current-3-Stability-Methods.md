@@ -14,9 +14,9 @@ Although this method is simple and robust, it presents significant risks. A comp
 
 This type of stablecoin is highly regulated as e-money institutions and overseen by bureaus such as the Financial Conduct Authority (FCA) and the Department of Financial Services (DFS). Therefore, a backdoor to control the coins is required.
 
-### Future Concerns with Cryptocurrencies Pegged Against the US Dollar
+### Future Concerns with Cryptocurrencies Pegged Against the US Dollar
 
-There are significant issues for stablecoin companies that have created digital coins where their stability comes from being pegged against fiat currencies, such as the US dollar, Euro, Yuan, etc. We believe that in the future, governments will step forward with their own digital coin, instead of letting the market be controlled by private companies. Therefore, once this happens in the US, all stablecoins remaining in the market that peg against fiat USD will likely disappear since there’s no logic for the public to keep buying coins pegged against the USD from a private company when it can be bought directly from ‘Uncle Sam’. (See [reference section links](TODO) to governments that are exploring this option of Central Bank Digital Currencies.)
+There are significant issues for stablecoin companies that have created digital coins where their stability comes from being pegged against fiat currencies, such as the US dollar, Euro, Yuan, etc. We believe that in the future, governments will step forward with their own digital coin, instead of letting the market be controlled by private companies. Therefore, once this happens in the US, all stablecoins remaining in the market that peg against fiat USD will likely disappear since there’s no logic for the public to keep buying coins pegged against the USD from a private company when it can be bought directly from ‘Uncle Sam’. (See [reference section links](https://github.com/ezo-network/ezo-token/wiki/References) to governments that are exploring this option of Central Bank Digital Currencies.)
 
 ## Method 2: Decentralized and Crypto-Collateralized
 
@@ -43,9 +43,12 @@ These scenarios can potentially create instability in the coin’s value, furthe
 
 Fiat currencies and commodities can drop in value and even crash completely due to inflation. For example, inflation stood at 31% in Argentina in the third quarter of 2018, effectively boosting interest rates in the South American country to 30%. But a high rate of inflation can happen to any country, even in the US where during the ‘70s and ‘80s the inflation rate crested 10%. Traditionally stable commodities such as silver and gold are not immune to volatility either and their price can dramatically increase or decrease based on various market forces.
 
-![todo](todo)
+![Gold](https://i.imgur.com/gGwQEQo.png)
+Source: [shadowstats.com](http://www.shadowstats.com/)
 
-![todo](todo)
+
+![Silver](https://i.imgur.com/62JxUmt.png)
+Source: [shadowstats.com](http://www.shadowstats.com/)
 
 ### Second Great Depression
 
