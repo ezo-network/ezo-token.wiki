@@ -1,6 +1,6 @@
 Element Zero enables partners—businesses, organizations and even governments—to create their own stablecoin, free of charge, based on the new algorithmic stability methodology that completely eliminates the possibility for any volatility in the first place.
 
-![todo](todo)
+![Turn-key Stablecoin Platform](https://i.imgur.com/fuQ0wuf.jpg)
 
 **True Stability**
 
