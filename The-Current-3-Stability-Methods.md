@@ -26,7 +26,7 @@ This stablecoin protocol works in a manner similar to a mortgage loan; users dep
 
 This protocol either works or completely fails and crashes. For example, if the value of the cryptocurrency-based collateral drops by more than 50% (which has happened more than once) the collateral funds cannot support this volatility and the coin will not be able to maintain its stability or its original value and has a high potential to collapse. At this point, the company managing the stablecoin will demand coin holders to return the stablecoin if the collateral value drop is 25% and the ratio reaches to 1:1.5. If the coin holders do not do this, then the company will resolve the issue through a foreclosure auction on the collateral offering it to the highest bidder—exactly like banks who take possession of homes that have not paid their mortgages on time.
 
-## Method 3: Decentralized and Non-Collateralized
+## Method 3: Decentralized and Non-Collateralized
 
 This method is non-collateralized, using neither fiat nor crypto to support the currency. It is backed by a strong confidence in the coin’s stability. In order to make this method work, two things need to take place:
 
