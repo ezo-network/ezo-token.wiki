@@ -2,9 +2,9 @@ Element Zero is a not-for-profit next generation payment network based on an alg
 
 Element Zero, created by Jointer, Inc. a blockchain startup based in Silicon Valley, CA emerged from Jointer’s need to provide its users a solution for stable, decentralized cryptocurrency payments. After in-depth reviews of existing stablecoins, Jointer concluded that none of the current stablecoins in the market were truly decentralized or 100% stable. Another factor identified during due diligence was that none of the stablecoins combat inflation, something needed in order to protect long-term purchasing power.
 
-- [Who We Are]()
-  - [Advisors]()
-  - [Team]()
+- [Who We Are](https://github.com/ezo-network/ezo-token/wiki/Who-We-Are)
+  - [Advisors](https://github.com/ezo-network/ezo-token/wiki/Who-We-Are#advisors)
+  - [Team](https://github.com/ezo-network/ezo-token/wiki/Who-We-Are#team)
 - [Background](https://github.com/ezo-network/ezo-token/wiki/Background)
 - [Introduction](https://github.com/ezo-network/ezo-token/wiki/Introduction)
 - [A Not-for-Profit Business Model](https://github.com/ezo-network/ezo-token/wiki/A-Not-for-Profit-Business-Model)
