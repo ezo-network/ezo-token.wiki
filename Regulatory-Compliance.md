@@ -25,7 +25,7 @@ In regulated countries such as the US, there are two options for non-accredited 
 
 Note: Non-accredited investors from non-regulated countries can freely purchase our stablecoins without restriction. To check if your country has regulations consult with your local legal representative.
 
-![todo](todo)
+![Non-accredited Investors](https://i.imgur.com/Rocyi9D.png)
 
 ### Offshore Offer—Reg S
 
