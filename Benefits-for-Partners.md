@@ -54,4 +54,4 @@ Partners can easily communicate with every holder of their coin.
 
 Redistribution of wealth to social causes, instead of sharing the profits with a select few.
 
-![todo](todo)
+![Table](https://i.imgur.com/FA4njGw.png)
