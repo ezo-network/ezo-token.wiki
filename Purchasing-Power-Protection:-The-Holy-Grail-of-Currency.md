@@ -2,13 +2,13 @@ Maintaining purchasing power is equally important to businesses and individual u
 
 For example, $100 in fiat currency with a traditional inflation rate of 3% per year, will only have $74.41 of purchasing power in ten years time. Element Zero stablecoins solve the problem of how to stabilize purchasing power and protects against inflation and market volatility.
 
-![todo](todo)
+![https://i.imgur.com/Y6knbMZ.png](https://i.imgur.com/Y6knbMZ.png)
 
 ## Element Zero Stablecoins Fixed Face Value
 
 Element Zero’s stablecoins face value will be fixed at $100 US and will remain equal to the purchasing power of $100, even in 10, 20, 30 years, because it is protected from inflation and even USD volatility.
 
-![todo](todo)
+![https://i.imgur.com/gTUqL9v.png](https://i.imgur.com/gTUqL9v.png)
 
 ## The Double-Edged Sword of Increased Life Expectancy and its Relationship to Inflation
 
@@ -16,7 +16,9 @@ Since 1930, the average life expectancy has increased by more than 15 years and 
 
 For example, over the past 100 years, inflation has averaged about three percent every year. At first glance, this might not seem significant. However, three percent inflation over 10 years means a 26 percent loss in the real value of fiat based holdings.
 
-![todo](todo)
+![https://i.imgur.com/YpaJZ0g.png](https://i.imgur.com/YpaJZ0g.png)
+
+Source: [Data from World Bank](https://data.worldbank.org/indicator/SP.DYN.LE00.IN)
 
 Someone once said that “while living longer is generally a very good thing, living longer than your money is not.” None of us know how long we will spend in retirement, which makes it very difficult to navigate when it comes to retirement planning. Think of planning for the future based on a moving target. Another major component to account for is the effect inflation has on retirement savings and effective ways to mitigate it.
 
