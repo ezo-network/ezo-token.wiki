@@ -39,7 +39,7 @@ Element Zero, created by Jointer, Inc. a blockchain startup based in Silicon Val
   - [Arbitration](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services#arbitration)
   - [Private Smart Contracts](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services#private-smart-contracts)
 - [Liquidity Protocol](https://github.com/ezo-network/ezo-token/wiki/Liquidity-Protocol)
-  - [The Best Way to Protect Liquidity from Crypto Crises]()
+  - [The Best Way to Protect Liquidity from Crypto Crises](https://github.com/ezo-network/ezo-token/wiki/Liquidity-Protocol#the-best-way-to-protect-liquidity-from-crypto-crises)
 - [Decentralized Liquidity System](https://github.com/ezo-network/ezo-token/wiki/Decentralized-Liquidity-System)
   - [Liquidity in Today’s Banking System: A Hybrid Collateralized/Non-collateralized Method](https://github.com/ezo-network/ezo-token/wiki/Decentralized-Liquidity-System#liquidity-in-todays-banking-system-a-hybrid-collateralizednon-collateralized-method)
   - [A Decentralized Liquidity System Based on a Hybrid of Collateralized/Non-collateralized Systems](https://github.com/ezo-network/ezo-token/wiki/Decentralized-Liquidity-System#a-decentralized-liquidity-system-based-on-a-hybrid-of-collateralizednon-collateralized-systems)
