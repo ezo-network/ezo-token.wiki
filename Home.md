@@ -38,6 +38,7 @@ Element Zero, created by Jointer, Inc. a blockchain startup based in Silicon Val
   - [Escrow Fee](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services#escrow-fee)
   - [Arbitration](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services#arbitration)
   - [Private Smart Contracts](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services#private-smart-contracts)
+- [Element Zero SmartSwap](https://github.com/ezo-network/ezo-token/wiki/Element-Zero-SmartSwap)
 - [Liquidity Protocol](https://github.com/ezo-network/ezo-token/wiki/Liquidity-Protocol)
   - [The Best Way to Protect Liquidity from Crypto Crises](https://github.com/ezo-network/ezo-token/wiki/Liquidity-Protocol#the-best-way-to-protect-liquidity-from-crypto-crises)
 - [Decentralized Liquidity System](https://github.com/ezo-network/ezo-token/wiki/Decentralized-Liquidity-System)
