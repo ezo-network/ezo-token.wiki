@@ -41,7 +41,7 @@ SEC Form S-1 is the initial registration form for new securities required by the
 
 [Read more about it.](https://www.investopedia.com/terms/s/sec-form-s-1.asp)
 
-## Blue Sky Laws
+### Blue Sky Laws
 
 Each state has laws that apply to the issuance and trading of securities. State securities laws are called “blue sky laws.” Most states require those broker-dealers and their representatives who conduct business in their state to register with the state's securities administrator. Each state's securities administrator has the power to revoke a broker-dealer's registration or any representatives license if either one has violated the state's securities laws. Securities must also be registered in the state before they may be sold there.
 
