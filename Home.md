@@ -33,6 +33,7 @@ Element Zero, created by Jointer, Inc. a blockchain startup based in Silicon Val
   - [Mass Adoption—A Catch](https://github.com/ezo-network/ezo-token/wiki/Purchasing-Power-Protection:-The-Holy-Grail-of-Currency#mass-adoptiona-catch-22)
 - [Algorithmic Stability Protocol](https://github.com/ezo-network/ezo-token/wiki/Algorithmic-Stability-Protocol)
   - [No Currency, Commodity or Collateral Needed](https://github.com/ezo-network/ezo-token/wiki/Algorithmic-Stability-Protocol#no-currency-commodity-or-collateral-needed)
+- [New Way for Payments](https://github.com/ezo-network/ezo-token/wiki/New-Way-for-Payments)
 - [Stablecoins for Goods and Services](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services)
   - [Escrow and Arbitration](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services#escrow-and-arbitration)
   - [Escrow Fee](https://github.com/ezo-network/ezo-token/wiki/Stablecoins-for-Goods-and-Services#escrow-fee)
